@@ -2,28 +2,28 @@
 class OcSwarm < Formula
   desc "Install, update and look after an OpenCode Swarm server and its hosts"
   homepage "https://ocswarm.com/"
-  version "0.1.0-beta.21"
+  version "0.1.0-beta.23"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/briandilley/oc-swarm/releases/download/v0.1.0-beta.21/oc-swarm-macos-arm64.tar.gz"
-      sha256 "74e6c646b212ffdbcc141183e1302ab6f6d222b0f7627fbab8bfb09ea6b27bfe"
+      url "https://github.com/briandilley/oc-swarm/releases/download/v0.1.0-beta.23/oc-swarm-macos-arm64.tar.gz"
+      sha256 "61dbb212971e563ac956c16e753e5d685c388d526ac90039786bff9818e21171"
     end
     on_intel do
-      url "https://github.com/briandilley/oc-swarm/releases/download/v0.1.0-beta.21/oc-swarm-macos-amd64.tar.gz"
-      sha256 "0591957586492f8b4c723edc149862d5eb5a6e0fef710b7d4107b6d2917ad0b1"
+      url "https://github.com/briandilley/oc-swarm/releases/download/v0.1.0-beta.23/oc-swarm-macos-amd64.tar.gz"
+      sha256 "3b755dd9930abf1cf923b1fe1d015eb95a0fb243fd7d8f030ad577c8ee4651f6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/briandilley/oc-swarm/releases/download/v0.1.0-beta.21/oc-swarm-linux-arm64.tar.gz"
-      sha256 "6ab47ccf4ad4fe74954acf2effc9a69c7b32614a4689b2b62d79637ae12ae93f"
+      url "https://github.com/briandilley/oc-swarm/releases/download/v0.1.0-beta.23/oc-swarm-linux-arm64.tar.gz"
+      sha256 "d1dae75cc12896ed2ab03c82c94bd7f746757ce1416009514f7e7e9907738297"
     end
     on_intel do
-      url "https://github.com/briandilley/oc-swarm/releases/download/v0.1.0-beta.21/oc-swarm-linux-amd64.tar.gz"
-      sha256 "ccc244431d000be23a912ed304e8ec79963607fcaebc9c34979e8f56f8aa0c40"
+      url "https://github.com/briandilley/oc-swarm/releases/download/v0.1.0-beta.23/oc-swarm-linux-amd64.tar.gz"
+      sha256 "7176e4653764d1097c66053cfb014a07270e43c58f13f20fcd2f6eeb385643a2"
     end
   end
 
